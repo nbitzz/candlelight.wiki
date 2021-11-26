@@ -1,2 +1,1 @@
-# Candlelight
-### User Guide
+# Candlelight User Guide
