@@ -1,1 +1,2 @@
-# Candlelight User Guide
+# Candlelight Wiki
+## User Guide
