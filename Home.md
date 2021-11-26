@@ -1,1 +1,1 @@
-Welcome to the candlelight wiki!
+Welcome to the Candlelight wiki!
