@@ -1,2 +1,2 @@
-# User Guide
-## Installations
+# Candlelight
+### User Guide
